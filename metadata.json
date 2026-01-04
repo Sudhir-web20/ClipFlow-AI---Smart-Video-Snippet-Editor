@@ -1,0 +1,7 @@
+{
+  "name": "ClipFlow AI - Smart Video Snippet Editor",
+  "description": "A premium AI-powered tool to repurpose long videos into viral social snippets. Auto-detect highlights, add captions, and export high-quality clips in seconds.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
